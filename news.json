@@ -1,11 +1,35 @@
 [
   {
-    "title": "Entscheidendes EM-Duell – Gautschis Ziel: Rumäninnen kitzeln und zeigen, was man draufhat",
-    "image": "https://www.srf.ch/static/cms/images//320ws/6ac886.webp"
+    "title": "Champions League, 6. Spieltag – Jurasek-Show: Bayern blamieren sich auch zu Hause gegen Prag",
+    "image": "https://www.srf.ch/static/cms/images//320ws/e9ac4a9.webp"
   },
   {
-    "title": "Rekord gegen die Türkei – Spanierin So Delgado schreibt mit 22 Toren EM-Geschichte",
-    "image": "https://www.srf.ch/static/cms/images//320ws/b972fd.webp"
+    "title": "Champions League: Round-up – Barcelona bezwingt City – Schärer bei Tumulten in Athen gefordert",
+    "image": "https://www.srf.ch/static/cms/images//320ws/289c15.webp"
+  },
+  {
+    "title": "Handball-EM der Frauen – Niederlage gegen Rumänien: Turnier für die Schweizerinnen vorbei",
+    "image": "https://www.srf.ch/static/cms/images//320ws/2793d7.webp"
+  },
+  {
+    "title": "Unihockey-WM – Finnische Schützenhilfe: Schweiz direkt im Viertelfinal",
+    "image": "https://www.srf.ch/static/cms/images//320ws/e160d0.webp"
+  },
+  {
+    "title": "Smith, Regez, Fiva & Co. – Die Routiniers geben im Skicross noch immer den Ton an",
+    "image": "https://www.srf.ch/static/cms/images//320ws/f2bd76.webp"
+  },
+  {
+    "title": "Skicross-Trainer der Schweiz – Abplanalp: Kann's mit Vonn, aber nicht mit Pistenfahrzeugen",
+    "image": "https://www.srf.ch/static/cms/images//320ws/01e5afe.webp"
+  },
+  {
+    "title": "«Podcast am Pistenrand» – Zeitlich optimal",
+    "image": "https://www.srf.ch/static/cms/images//320ws/b2e32b.webp"
+  },
+  {
+    "title": "ANOC-Generalversammlung – Coventrys Ruf nach Neutralität verleiht Russland Rückenwind",
+    "image": "https://www.srf.ch/static/cms/images//320ws/22a030.webp"
   },
   {
     "title": "Rassismus-Eklat an Schach-WM – Kommentator Cuenca entschuldigt sich für rassistische Äusserungen",
@@ -16,20 +40,8 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/2cb6f91.webp"
   },
   {
-    "title": "Aston Villa empfängt PSG – Zeigt Manzambi sein Können gegen den Champions-League-Sieger?",
-    "image": "https://www.srf.ch/static/cms/images//320ws/27df0f.webp"
-  },
-  {
-    "title": "Kracher in Champions League – Rodris Duell mit dem Ex-Klub verhindert Probleme im Kalender",
-    "image": "https://www.srf.ch/static/cms/images//320ws/4ad2e5.webp"
-  },
-  {
     "title": "«Ref Cam» im Cup-Knaller – Schärer zu Shaqiri: «In England wird auch besser gespielt»",
     "image": "https://www.srf.ch/static/cms/images//320ws/4f071b.webp"
-  },
-  {
-    "title": "An der Unihockey-WM – Entscheidet das Los über das Schweizer Schicksal?",
-    "image": "https://www.srf.ch/static/cms/images//320ws/ea1415.webp"
   },
   {
     "title": "9:2-Sieg über New York Rangers – «Swiss Devils» hamstern bei Torfestival 10 Skorerpunkte",
@@ -92,10 +104,6 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/9cea28.webp"
   },
   {
-    "title": "Unihockey-WM in Tampere – 9:3-Erfolg: Niklas Graf und Jan Zaugg führen die Nati zum 1. Sieg",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c45976.webp"
-  },
-  {
     "title": "Auch gegen GC mit Doppelpack – Ein «Poacher» namens Hunziker: St. Gallens «neuer» Vogt",
     "image": "https://www.srf.ch/static/cms/images//320ws/07281da.webp"
   },
@@ -116,16 +124,20 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/52f293.webp"
   },
   {
-    "title": "Quali für WM 2027 verpasst – Nach dem Traumlos der Albtraum – und jetzt der Umbruch?",
-    "image": "https://www.srf.ch/static/cms/images//320ws/5b82df.webp"
-  },
-  {
-    "title": "«Podcast am Pistenrand» – Im Training bei Wirbel Sturm",
-    "image": "https://www.srf.ch/static/cms/images//320ws/b2e32b.webp"
-  },
-  {
     "title": "Fussball-Podcast Sykora Gisler – «Wir Luzerner haben es halt nicht so hoch im Grind»",
     "image": "https://www.srf.ch/static/cms/images//320ws/b2f744d.webp"
+  },
+  {
+    "title": "Kracher in Champions League – Rodris Duell mit dem Ex-Klub verhindert Probleme im Kalender",
+    "image": "https://www.srf.ch/static/cms/images//320ws/4ad2e5.webp"
+  },
+  {
+    "title": "Aston Villa empfängt PSG – Zeigt Manzambi sein Können gegen den Champions-League-Sieger?",
+    "image": "https://www.srf.ch/static/cms/images//320ws/27df0f.webp"
+  },
+  {
+    "title": "Quali für WM 2027 verpasst – Nach dem Traumlos der Albtraum – und jetzt der Umbruch?",
+    "image": "https://www.srf.ch/static/cms/images//320ws/5b82df.webp"
   },
   {
     "title": "Fussball-Gallery vom Weekend – «Chlaus»-Rasenpfleger, 3-mal Schick und der getarnte Biathlon-Fan",
@@ -138,18 +150,6 @@
   {
     "title": "Fussball aus den Topligen – Jashari schiesst Milan zum Sieg – dezimiertes Real spielt nur 1:1",
     "image": "https://www.srf.ch/static/cms/images//320ws/3a4ee9.webp"
-  },
-  {
-    "title": "16. Runde in der Super League – Später Ausgleich: Magnins Lausanne spielt erneut unentschieden",
-    "image": "https://www.srf.ch/static/cms/images//320ws/203d4e.webp"
-  },
-  {
-    "title": "3:1-Sieg gegen GC – St. Gallen behält im Duell der Cup-Verlierer die Oberhand",
-    "image": "https://www.srf.ch/static/cms/images//320ws/f7545a8.webp"
-  },
-  {
-    "title": "Fifa-Machtkampf – Infantino-Konkurrent Diallo: Gegen «das Gift der Teilung»",
-    "image": "https://www.srf.ch/static/cms/images//320ws/253bfd.webp"
   },
   {
     "title": "News im Schweizer Eishockey – Suri wird Headcoach bei Olten – Zugs Hofmann fällt aus",
@@ -272,27 +272,27 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/128f27.webp"
   },
   {
+    "title": "An der Unihockey-WM – Entscheidet das Los über das Schweizer Schicksal?",
+    "image": "https://www.srf.ch/static/cms/images//320ws/ea1415.webp"
+  },
+  {
+    "title": "Entscheidendes EM-Duell – Gautschis Ziel: Rumäninnen kitzeln und zeigen, was man draufhat",
+    "image": "https://www.srf.ch/static/cms/images//320ws/6ac886.webp"
+  },
+  {
+    "title": "Rekord gegen die Türkei – Spanierin So Delgado schreibt mit 22 Toren EM-Geschichte",
+    "image": "https://www.srf.ch/static/cms/images//320ws/b972fd.webp"
+  },
+  {
+    "title": "Unihockey-WM in Tampere – 9:3-Erfolg: Niklas Graf und Jan Zaugg führen die Nati zum 1. Sieg",
+    "image": "https://www.srf.ch/static/cms/images//320ws/c45976.webp"
+  },
+  {
     "title": "Weitere Sport-News – Gukesh schlägt mit schwarz zurück – Kosteniuk gewinnt Rapid-EM",
     "image": "https://www.srf.ch/static/cms/images//320ws/2d0059c.webp"
   },
   {
     "title": "News aus den US Sports – Bürki mit St. Louis im Halbfinal – Wizards schlagen den Meister",
     "image": "https://www.srf.ch/static/cms/images//320ws/36ccc5.webp"
-  },
-  {
-    "title": "Handball-EM der Frauen – Norwegen wie erwartet zu stark: Schweizerinnen unterliegen klar",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c7de976.webp"
-  },
-  {
-    "title": "Weitere Sport-News – Schweizer Degenfechter triumphieren – Sindarov weiter im Vorteil",
-    "image": "https://www.srf.ch/static/cms/images//320ws/8bc386.webp"
-  },
-  {
-    "title": "Unihockey-WM in Tampere – Schweizer zeigen Moral, drehen die Partie, spielen aber nur remis",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c00d37f.webp"
-  },
-  {
-    "title": "Schlusstag an der Kurzbahn-WM – Lagen-Staffel senkt Schweizer Rekord und wird Siebte",
-    "image": "https://www.srf.ch/static/cms/images//320ws/79ffc9.webp"
   }
 ]
