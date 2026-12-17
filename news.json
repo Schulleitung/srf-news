@@ -1,5 +1,17 @@
 [
   {
+    "title": "Conference League – Auch dank Goalie-Flop: Lugano siegt und steht im Achtelfinal",
+    "image": "https://www.srf.ch/static/cms/images//320ws/bfa339.webp"
+  },
+  {
+    "title": "5. Niederlage im 6. Spiel – 1:4 in Sofia: Thuns Europacup-Reise endet bei ZSKA",
+    "image": "https://www.srf.ch/static/cms/images//320ws/dd4994.webp"
+  },
+  {
+    "title": "Conference League: Round-up – Monaco und Freiburg souverän – Ajax büsst spät für frühe Rote",
+    "image": "https://www.srf.ch/static/cms/images//320ws/f64aec.webp"
+  },
+  {
     "title": "Junge Speed-Hoffnungsträgerin – Grob: «Wie ein Wechsel in eine andere Liga»",
     "image": "https://www.srf.ch/static/cms/images//320ws/ec2cda.webp"
   },
@@ -16,12 +28,8 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/80956b.webp"
   },
   {
-    "title": "Internationale Fussball-News – Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
-    "image": "https://www.srf.ch/static/cms/images//320ws/7cc681.webp"
-  },
-  {
-    "title": "Schweizer Fussball-News – YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
-    "image": "https://www.srf.ch/static/cms/images//320ws/033106.webp"
+    "title": "Darts-WM in London – Mitfavorit Price scheitert überraschend in der 1. Runde",
+    "image": "https://www.srf.ch/static/cms/images//320ws/0b752e.webp"
   },
   {
     "title": "Motorsport-News – Fernandez tritt in Marquez' Fussstapfen bei Ducati",
@@ -34,6 +42,14 @@
   {
     "title": "News aus dem Radsport – Vingegaard startet 2027 bei der Tour de France",
     "image": "https://www.srf.ch/static/cms/images//320ws/87bae2.webp"
+  },
+  {
+    "title": "Internationale Fussball-News – Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
+    "image": "https://www.srf.ch/static/cms/images//320ws/7cc681.webp"
+  },
+  {
+    "title": "Schweizer Fussball-News – YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
+    "image": "https://www.srf.ch/static/cms/images//320ws/033106.webp"
   },
   {
     "title": "Beim Rennen in Carezza – 6. Weltcupsieg für Alpin-Snowboarder Caviezel",
@@ -52,48 +68,12 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/3133ce.webp"
   },
   {
-    "title": "Länderturnier der NHL – Schweiz 2028 erstmals am World Cup of Hockey",
-    "image": "https://www.srf.ch/static/cms/images//320ws/ae961e.webp"
-  },
-  {
-    "title": "National League am Mittwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
-    "image": "https://www.srf.ch/static/cms/images//320ws/93df5a.webp"
-  },
-  {
-    "title": "Fan-Liebling, Familienbande – So haben die Tigers ihr Spengler-Cup-Kader verfeinert",
-    "image": "https://www.srf.ch/static/cms/images//320ws/dd0b70.webp"
-  },
-  {
     "title": "Mehr Chancengleichheit – Budgetobergrenze soll für mehr Spannung im Radsport sorgen",
     "image": "https://www.srf.ch/static/cms/images//320ws/93e81e.webp"
   },
   {
     "title": "Am Sonntag um 18:00 Uhr – FCZ-Trainer Marcel Koller zu Gast im «Sportpanorama»",
     "image": "https://www.srf.ch/static/cms/images//320ws/f06440.webp"
-  },
-  {
-    "title": "Women's Champions League – Servette Chênois unterliegt Paris und scheidet aus",
-    "image": "https://www.srf.ch/static/cms/images//320ws/64c09f.webp"
-  },
-  {
-    "title": "News aus den US Sports – George bleibt blass – Doncic mit neuem Rekord",
-    "image": "https://www.srf.ch/static/cms/images//320ws/38756d.webp"
-  },
-  {
-    "title": "551. Spiel in der NLA – Dramatische Partie: Winkler neuer Rekordmann in der Handball-Liga",
-    "image": "https://www.srf.ch/static/cms/images//320ws/ea88f39.webp"
-  },
-  {
-    "title": "Es fehlt weiterhin an Geld – Eine Schwimm-EM in Basel wird immer unrealistischer",
-    "image": "https://www.srf.ch/static/cms/images//320ws/e1afee3.webp"
-  },
-  {
-    "title": "Weitere Sport-News – Halbfinalisten an der Handball-EM der Frauen bekannt",
-    "image": "https://www.srf.ch/static/cms/images//320ws/f6282c.webp"
-  },
-  {
-    "title": "2:0-Sieg vs. Mamelodi Sundowns – PSG verteidigt Titel im Intercontinental Cup",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c146ab.webp"
   },
   {
     "title": "Wohl weiterhin 48 Teams – Alle sechs Gastgeber bei der WM 2030 dabei",
@@ -124,16 +104,28 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/988bbe.webp"
   },
   {
+    "title": "Women's Champions League – Servette Chênois unterliegt Paris und scheidet aus",
+    "image": "https://www.srf.ch/static/cms/images//320ws/64c09f.webp"
+  },
+  {
+    "title": "2:0-Sieg vs. Mamelodi Sundowns – PSG verteidigt Titel im Intercontinental Cup",
+    "image": "https://www.srf.ch/static/cms/images//320ws/c146ab.webp"
+  },
+  {
     "title": "Letztes Spiel in CL-Ligaphase – Für Servette Chênois geht es ums europäische Überwintern",
     "image": "https://www.srf.ch/static/cms/images//320ws/c847ca.webp"
   },
   {
-    "title": "Haaland an der Spitze abgelöst – 250 Mio. Euro: Yamal stellt Marktwert-Rekord auf",
-    "image": "https://www.srf.ch/static/cms/images//320ws/efe3f3.webp"
+    "title": "Länderturnier der NHL – Schweiz 2028 erstmals am World Cup of Hockey",
+    "image": "https://www.srf.ch/static/cms/images//320ws/ae961e.webp"
   },
   {
-    "title": "Strategie bis 2030 – SFV will den Boom nutzen",
-    "image": "https://www.srf.ch/static/cms/images//320ws/b536d7.webp"
+    "title": "National League am Mittwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
+    "image": "https://www.srf.ch/static/cms/images//320ws/93df5a.webp"
+  },
+  {
+    "title": "Fan-Liebling, Familienbande – So haben die Tigers ihr Spengler-Cup-Kader verfeinert",
+    "image": "https://www.srf.ch/static/cms/images//320ws/dd0b70.webp"
   },
   {
     "title": "Schweizer Eishockey-News – Hollenstein tritt zurück – Nati erstmals seit 23 Jahren in Zug",
@@ -146,18 +138,6 @@
   {
     "title": "Champions Hockey League – Davos und Freiburg bleiben im Viertelfinal auf der Strecke",
     "image": "https://www.srf.ch/static/cms/images//320ws/e18fca.webp"
-  },
-  {
-    "title": "Zurück bei Nashville und Josi – Niederreiter: «Es fühlt sich an wie ein Nachhausekommen»",
-    "image": "https://www.srf.ch/static/cms/images//320ws/add3d46.webp"
-  },
-  {
-    "title": "Nach Fall um Ambris Järventie – Braucht es im Schweizer Eishockey härtere Strafen?",
-    "image": "https://www.srf.ch/static/cms/images//320ws/261e5a.webp"
-  },
-  {
-    "title": "Champions Hockey League – 3-Tore-Rückstände: Freiburg und Davos stehen unter Zugzwang",
-    "image": "https://www.srf.ch/static/cms/images//320ws/fd16f7e.webp"
   },
   {
     "title": "News aus dem Tennis – Cruz Hewitt erhält Wildcard für Australian Open",
@@ -256,27 +236,27 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/f9959c.webp"
   },
   {
+    "title": "News aus den US Sports – George bleibt blass – Doncic mit neuem Rekord",
+    "image": "https://www.srf.ch/static/cms/images//320ws/38756d.webp"
+  },
+  {
+    "title": "551. Spiel in der NLA – Dramatische Partie: Winkler neuer Rekordmann in der Handball-Liga",
+    "image": "https://www.srf.ch/static/cms/images//320ws/ea88f39.webp"
+  },
+  {
+    "title": "Weitere Sport-News – Halbfinalisten an der Handball-EM der Frauen bekannt",
+    "image": "https://www.srf.ch/static/cms/images//320ws/f6282c.webp"
+  },
+  {
+    "title": "Es fehlt weiterhin an Geld – Eine Schwimm-EM in Basel wird immer unrealistischer",
+    "image": "https://www.srf.ch/static/cms/images//320ws/e1afee3.webp"
+  },
+  {
     "title": "News aus dem Skisport – Monney wieder bester Schweizer –  auch Odermatt schnell",
     "image": "https://www.srf.ch/static/cms/images//320ws/877a06.webp"
   },
   {
     "title": "Für Brisbane 2032 – Pferdesport auf Olympia-Streichliste",
     "image": "https://www.srf.ch/static/cms/images//320ws/53c1b9d.webp"
-  },
-  {
-    "title": "«Switzerland 2038» – Schweizer Olympia-Kandidatur geht in den «gezielten Dialog»",
-    "image": "https://www.srf.ch/static/cms/images//320ws/8dff0c.webp"
-  },
-  {
-    "title": "Im Weltcup 6 Mal auf Podest – Sprint-Spezialist Riebli hört Ende Saison auf",
-    "image": "https://www.srf.ch/static/cms/images//320ws/0d196c.webp"
-  },
-  {
-    "title": "News aus den US Sports – Boston Celtics nach Sieg über Georges Wizards neu Tabellenführer",
-    "image": "https://www.srf.ch/static/cms/images//320ws/b235e3.webp"
-  },
-  {
-    "title": "Meiste Spiele in der Nati A – Marc Winkler: Wacker Thuns treue Seele wird zum Rekordmann",
-    "image": "https://www.srf.ch/static/cms/images//320ws/361830.webp"
   }
 ]
