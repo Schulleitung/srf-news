@@ -1,5 +1,13 @@
 [
   {
+    "title": "Skispringen in Engelberg – Zauberformel Selbstvertrauen: Hauswirth will zuhause hoch hinaus",
+    "image": "https://www.srf.ch/static/cms/images//320ws/889aab.webp"
+  },
+  {
+    "title": "In eigener Sache – Nico Rindlisbacher verstärkt das Kommentatorenteam von SRF Sport",
+    "image": "https://www.srf.ch/static/cms/images//320ws/640505.webp"
+  },
+  {
     "title": "Conference League – Auch dank Goalie-Flop: Lugano siegt und steht im Achtelfinal",
     "image": "https://www.srf.ch/static/cms/images//320ws/bfa339.webp"
   },
@@ -12,20 +20,28 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/f64aec.webp"
   },
   {
-    "title": "Junge Speed-Hoffnungsträgerin – Grob: «Wie ein Wechsel in eine andere Liga»",
-    "image": "https://www.srf.ch/static/cms/images//320ws/ec2cda.webp"
+    "title": "NHL in der Nacht auf Freitag – Hischier und Fiala treffen: Schweizer Stars in Skorerlaune",
+    "image": "https://www.srf.ch/static/cms/images//320ws/9645dc.webp"
+  },
+  {
+    "title": "1. Sieg der Klubgeschichte – Müller führt Hamilton zu historischem Erfolg",
+    "image": "https://www.srf.ch/static/cms/images//320ws/e2efa9.webp"
+  },
+  {
+    "title": "Internationale Fussball-News – Probierz wird Lettlands Nationaltrainer",
+    "image": "https://www.srf.ch/static/cms/images//320ws/af09c6.webp"
+  },
+  {
+    "title": "National League am Freitag – Audio-Konferenz mit ZSC Lions – Bern und Lugano – Zug",
+    "image": "https://www.srf.ch/static/cms/images//320ws/fa7f21.webp"
   },
   {
     "title": "SRF überträgt live – Wawrinka-Abschied: Die finale Rückhand wird am Samstag gespielt",
     "image": "https://www.srf.ch/static/cms/images//320ws/6f06381.webp"
   },
   {
-    "title": "3 Schweizer in den Top 8 – Paris schnappt Odermatt den Gröden-Sieg weg",
-    "image": "https://www.srf.ch/static/cms/images//320ws/0396f0.webp"
-  },
-  {
-    "title": "Rang 11 im 2. Weltcupeinsatz – Shootingstar Manser: Im Lift direkt in die Weltspitze",
-    "image": "https://www.srf.ch/static/cms/images//320ws/80956b.webp"
+    "title": "Weitere Sport-News – Viquerats Rekordjagd geht im grossen Becken weiter",
+    "image": "https://www.srf.ch/static/cms/images//320ws/333302.webp"
   },
   {
     "title": "Darts-WM in London – Mitfavorit Price scheitert überraschend in der 1. Runde",
@@ -40,32 +56,16 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/3b16b66.webp"
   },
   {
-    "title": "News aus dem Radsport – Vingegaard startet 2027 bei der Tour de France",
-    "image": "https://www.srf.ch/static/cms/images//320ws/87bae2.webp"
+    "title": "3 Schweizer in den Top 8 – Paris schnappt Odermatt den Gröden-Sieg weg",
+    "image": "https://www.srf.ch/static/cms/images//320ws/0396f0.webp"
   },
   {
-    "title": "Internationale Fussball-News – Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
-    "image": "https://www.srf.ch/static/cms/images//320ws/7cc681.webp"
-  },
-  {
-    "title": "Schweizer Fussball-News – YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
-    "image": "https://www.srf.ch/static/cms/images//320ws/033106.webp"
-  },
-  {
-    "title": "Beim Rennen in Carezza – 6. Weltcupsieg für Alpin-Snowboarder Caviezel",
-    "image": "https://www.srf.ch/static/cms/images//320ws/3476ac4.webp"
-  },
-  {
-    "title": "Nach 4 Rennen ist Schluss – Riesenslalom-Spezialist Caviezel bricht Saison ab",
-    "image": "https://www.srf.ch/static/cms/images//320ws/4fe210.webp"
+    "title": "Rang 11 im 2. Weltcupeinsatz – Shootingstar Manser: Im Lift direkt in die Weltspitze",
+    "image": "https://www.srf.ch/static/cms/images//320ws/80956b.webp"
   },
   {
     "title": "«Sports Awards» 2026 – Je 6 «Sportlerinnen» und «Sportler» nominiert",
     "image": "https://www.srf.ch/static/cms/images//320ws/c1485e.webp"
-  },
-  {
-    "title": "News aus der National League – Biel-Goalie Säteri verletzt – eine Spielsperre für Malgin",
-    "image": "https://www.srf.ch/static/cms/images//320ws/3133ce.webp"
   },
   {
     "title": "Mehr Chancengleichheit – Budgetobergrenze soll für mehr Spannung im Radsport sorgen",
@@ -92,6 +92,14 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/b2e32b.webp"
   },
   {
+    "title": "Internationale Fussball-News – Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
+    "image": "https://www.srf.ch/static/cms/images//320ws/7cc681.webp"
+  },
+  {
+    "title": "Schweizer Fussball-News – YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
+    "image": "https://www.srf.ch/static/cms/images//320ws/033106.webp"
+  },
+  {
     "title": "Luganos Gegner im Fokus – Sint-Truidense VV: Ein Stück Japan mitten in Belgien",
     "image": "https://www.srf.ch/static/cms/images//320ws/ec1119.webp"
   },
@@ -108,12 +116,8 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/64c09f.webp"
   },
   {
-    "title": "2:0-Sieg vs. Mamelodi Sundowns – PSG verteidigt Titel im Intercontinental Cup",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c146ab.webp"
-  },
-  {
-    "title": "Letztes Spiel in CL-Ligaphase – Für Servette Chênois geht es ums europäische Überwintern",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c847ca.webp"
+    "title": "News aus der National League – Biel-Goalie Säteri verletzt – eine Spielsperre für Malgin",
+    "image": "https://www.srf.ch/static/cms/images//320ws/3133ce.webp"
   },
   {
     "title": "Länderturnier der NHL – Schweiz 2028 erstmals am World Cup of Hockey",
@@ -134,10 +138,6 @@
   {
     "title": "Erfolglose NHL-Schweizer – Predators-Klatsche bei Niederreiter-Debüt – Devils-Serie gerissen",
     "image": "https://www.srf.ch/static/cms/images//320ws/da9a60.webp"
-  },
-  {
-    "title": "Champions Hockey League – Davos und Freiburg bleiben im Viertelfinal auf der Strecke",
-    "image": "https://www.srf.ch/static/cms/images//320ws/e18fca.webp"
   },
   {
     "title": "News aus dem Tennis – Cruz Hewitt erhält Wildcard für Australian Open",
@@ -164,6 +164,14 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/d2ab20.webp"
   },
   {
+    "title": "Junge Speed-Hoffnungsträgerin – Grob: «Wie ein Wechsel in eine andere Liga»",
+    "image": "https://www.srf.ch/static/cms/images//320ws/ec2cda.webp"
+  },
+  {
+    "title": "Nach 4 Rennen ist Schluss – Riesenslalom-Spezialist Caviezel bricht Saison ab",
+    "image": "https://www.srf.ch/static/cms/images//320ws/4fe210.webp"
+  },
+  {
     "title": "News aus dem Skisport – Klassische Gröden-Abfahrt bereits am Donnerstag",
     "image": "https://www.srf.ch/static/cms/images//320ws/9c1ae8.webp"
   },
@@ -178,14 +186,6 @@
   {
     "title": "Skitraum lebt in Gruppe weiter – Simone Wild: Nicht ohne ein Team",
     "image": "https://www.srf.ch/static/cms/images//320ws/eed41f.webp"
-  },
-  {
-    "title": "News aus dem Skisport – Hector und Franzoni fallen aus – Saison für Miradoli vorbei",
-    "image": "https://www.srf.ch/static/cms/images//320ws/8ab3bf.webp"
-  },
-  {
-    "title": "Schon 5 Siege in 8 Rennen – Überflieger Pinheiro Braathen beeindruckt und fordert Odermatt",
-    "image": "https://www.srf.ch/static/cms/images//320ws/b232e1.webp"
   },
   {
     "title": "Valencia Marathon – Schlumpf mit Schweizer Rekord und Olympia-Limite",
@@ -236,6 +236,10 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/f9959c.webp"
   },
   {
+    "title": "Beim Rennen in Carezza – 6. Weltcupsieg für Alpin-Snowboarder Caviezel",
+    "image": "https://www.srf.ch/static/cms/images//320ws/3476ac4.webp"
+  },
+  {
     "title": "News aus den US Sports – George bleibt blass – Doncic mit neuem Rekord",
     "image": "https://www.srf.ch/static/cms/images//320ws/38756d.webp"
   },
@@ -254,9 +258,5 @@
   {
     "title": "News aus dem Skisport – Monney wieder bester Schweizer –  auch Odermatt schnell",
     "image": "https://www.srf.ch/static/cms/images//320ws/877a06.webp"
-  },
-  {
-    "title": "Für Brisbane 2032 – Pferdesport auf Olympia-Streichliste",
-    "image": "https://www.srf.ch/static/cms/images//320ws/53c1b9d.webp"
   }
 ]
