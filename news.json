@@ -1,5 +1,33 @@
 [
   {
+    "title": "Schneefall und Nebel – Der zweite Super-G in St. Moritz wird abgesagt",
+    "image": "https://www.srf.ch/static/cms/images//320ws/ec0395.webp"
+  },
+  {
+    "title": "Skicross in Innichen – Smith scheidet mit nächstem Podestplatz vor Augen aus",
+    "image": "https://www.srf.ch/static/cms/images//320ws/78c9c21.webp"
+  },
+  {
+    "title": "Es geht Richtung 500. Spiel – Pius Suter bei den Blues: 1. Sahne in der 4. Linie",
+    "image": "https://www.srf.ch/static/cms/images//320ws/6cb2be.webp"
+  },
+  {
+    "title": "NHL in der Nacht auf Samstag – Nashville gewinnt in New York klar",
+    "image": "https://www.srf.ch/static/cms/images//320ws/a445c1.webp"
+  },
+  {
+    "title": "1:0-Finalsieg – Müllers Vancouver Whitecaps erstmals MLS-Champion",
+    "image": "https://www.srf.ch/static/cms/images//320ws/7f2848.webp"
+  },
+  {
+    "title": "NBA in der Nacht auf Samstag – Niederhäuser überzeugt bei Comeback",
+    "image": "https://www.srf.ch/static/cms/images//320ws/a7717e.webp"
+  },
+  {
+    "title": "Wadenverletzung artete aus – «Ich musste sehr untendurch»: Ryhner nach 11 Horrormonaten zurück",
+    "image": "https://www.srf.ch/static/cms/images//320ws/358237.webp"
+  },
+  {
     "title": "National League am Freitag – Bern zwingt auch ZSC in die Knie – Lugano schlägt Zug",
     "image": "https://www.srf.ch/static/cms/images//320ws/c28e0dd.webp"
   },
@@ -54,18 +82,6 @@
   {
     "title": "Kein Rennen am Freitag – Wetter spielt nicht mit: Super-G in Gröden abgesagt",
     "image": "https://www.srf.ch/static/cms/images//320ws/ffcce64.webp"
-  },
-  {
-    "title": "News aus dem Wintersport – Ammann schafft Quali hauchdünn – Blatty im Monobob auf Rang 6",
-    "image": "https://www.srf.ch/static/cms/images//320ws/3564c90.webp"
-  },
-  {
-    "title": "Skicross in Innichen – Smith als 7. beste Schweizerin – kurioser Final bei den Männern",
-    "image": "https://www.srf.ch/static/cms/images//320ws/59b9e9.webp"
-  },
-  {
-    "title": "News aus dem Skisport – Saisonende für Iten – Kronplatz springt für Tremblant ein",
-    "image": "https://www.srf.ch/static/cms/images//320ws/99b398.webp"
   },
   {
     "title": "SRF überträgt live – Wawrinka-Abschied: Die finale Rückhand wird am Samstag gespielt",
@@ -176,6 +192,10 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/d2ab20.webp"
   },
   {
+    "title": "News aus dem Skisport – Saisonende für Iten – Kronplatz springt für Tremblant ein",
+    "image": "https://www.srf.ch/static/cms/images//320ws/99b398.webp"
+  },
+  {
     "title": "Junge Speed-Hoffnungsträgerin – Grob: «Wie ein Wechsel in eine andere Liga»",
     "image": "https://www.srf.ch/static/cms/images//320ws/ec2cda.webp"
   },
@@ -194,10 +214,6 @@
   {
     "title": "News aus dem Skisport – Klassische Gröden-Abfahrt bereits am Donnerstag",
     "image": "https://www.srf.ch/static/cms/images//320ws/9c1ae8.webp"
-  },
-  {
-    "title": "Schweizer Top-Duo vor Gröden – Odermatt und von Allmen: Hoffen auf Flow statt «Scheisstiming»",
-    "image": "https://www.srf.ch/static/cms/images//320ws/0eb5d9c.webp"
   },
   {
     "title": "Valencia Marathon – Schlumpf mit Schweizer Rekord und Olympia-Limite",
@@ -248,6 +264,14 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/5819bd.webp"
   },
   {
+    "title": "News aus dem Wintersport – Ammann schafft Quali hauchdünn – Blatty im Monobob auf Rang 6",
+    "image": "https://www.srf.ch/static/cms/images//320ws/3564c90.webp"
+  },
+  {
+    "title": "Skicross in Innichen – Smith als 7. beste Schweizerin – kurioser Final bei den Männern",
+    "image": "https://www.srf.ch/static/cms/images//320ws/59b9e9.webp"
+  },
+  {
     "title": "Darts-WM in London – Mitfavorit Price scheitert überraschend in der 1. Runde",
     "image": "https://www.srf.ch/static/cms/images//320ws/0b752e.webp"
   },
@@ -262,13 +286,5 @@
   {
     "title": "News aus den US Sports – George bleibt blass – Doncic mit neuem Rekord",
     "image": "https://www.srf.ch/static/cms/images//320ws/38756d.webp"
-  },
-  {
-    "title": "551. Spiel in der NLA – Dramatische Partie: Winkler neuer Rekordmann in der Handball-Liga",
-    "image": "https://www.srf.ch/static/cms/images//320ws/ea88f39.webp"
-  },
-  {
-    "title": "Weitere Sport-News – Halbfinalisten an der Handball-EM der Frauen bekannt",
-    "image": "https://www.srf.ch/static/cms/images//320ws/f6282c.webp"
   }
 ]
