@@ -1,5 +1,9 @@
 [
   {
+    "title": "Beim Stand von 1:0 – FC Basel – FC Zürich wegen Starkregens abgebrochen",
+    "image": "https://www.srf.ch/static/cms/images//320ws/0de2b1f.webp"
+  },
+  {
     "title": "3:2-Heimsieg gegen Luzern – GC-Verteidiger Pllana: Zuerst Brummschädel, dann Matchwinner",
     "image": "https://www.srf.ch/static/cms/images//320ws/1d97e5.webp"
   },
@@ -8,8 +12,20 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/2c0c7b.webp"
   },
   {
+    "title": "Wawrinka-Abschied in Genf – Show und Spass – und eine letzte Backhand zum «Fedrinka»-Sieg",
+    "image": "https://www.srf.ch/static/cms/images//320ws/9e1cd99.webp"
+  },
+  {
     "title": "Spiel von Licht und Schatten – Wawrinka und der lange Schatten Federers",
     "image": "https://www.srf.ch/static/cms/images//320ws/fc2607.webp"
+  },
+  {
+    "title": "National League am Samstag – Zug stoppt die Tigers – ZSC gibt 5:2-Vorsprung preis",
+    "image": "https://www.srf.ch/static/cms/images//320ws/6614a3.webp"
+  },
+  {
+    "title": "Debüt im Jahr 2003 – EVZ-Urgestein Diaz tritt dem 1000er-Klub bei",
+    "image": "https://www.srf.ch/static/cms/images//320ws/0cb83e.webp"
   },
   {
     "title": "Skispringer in Engelberg – Deschwanden verpasst Podest beim Heim-Weltcup knapp",
@@ -24,11 +40,11 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/db19e9c.webp"
   },
   {
-    "title": "Fussball aus den Topligen – Vargas erzielt bei Sevilla-Sieg sein 4. Saisontor",
+    "title": "Internationaler Fussball – Vargas mit 4. Saisontor – Okoh und Amenda zurück",
     "image": "https://www.srf.ch/static/cms/images//320ws/244cee.webp"
   },
   {
-    "title": "News aus dem Wintersport – Boarderin Von Siebenthal disqualifiziert – Bobfahrer Vogt 8.",
+    "title": "News aus dem Wintersport – Boarderin von Siebenthal disqualifiziert – Bobfahrer Vogt 8.",
     "image": "https://www.srf.ch/static/cms/images//320ws/629d90.webp"
   },
   {
@@ -60,10 +76,6 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/358237.webp"
   },
   {
-    "title": "National League am Freitag – Bern zwingt auch ZSC in die Knie – Lugano schlägt Zug",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c28e0dd.webp"
-  },
-  {
     "title": "«Bis auf Weiteres» – Krise beim HCD: Lemieux und Nussbaumer werden ausgemustert",
     "image": "https://www.srf.ch/static/cms/images//320ws/614115.webp"
   },
@@ -88,28 +100,8 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/9201f2.webp"
   },
   {
-    "title": "«Sports Awards» 2026 – Je 6 «Sportlerinnen» und «Sportler» nominiert",
-    "image": "https://www.srf.ch/static/cms/images//320ws/c1485e.webp"
-  },
-  {
     "title": "Am Sonntag um 18:00 Uhr – FCZ-Trainer Marcel Koller zu Gast im «Sportpanorama»",
     "image": "https://www.srf.ch/static/cms/images//320ws/f06440.webp"
-  },
-  {
-    "title": "Croci-Torti als Antreiber – Wie der FC Lugano zum Abbild seines Trainers wurde",
-    "image": "https://www.srf.ch/static/cms/images//320ws/985d02.webp"
-  },
-  {
-    "title": "Conference League – Auch dank Goalie-Flop: Lugano siegt und steht im Achtelfinal",
-    "image": "https://www.srf.ch/static/cms/images//320ws/bfa339.webp"
-  },
-  {
-    "title": "5. Niederlage im 6. Spiel – 1:4 in Sofia: Thuns Europacup-Reise endet bei ZSKA",
-    "image": "https://www.srf.ch/static/cms/images//320ws/dd4994.webp"
-  },
-  {
-    "title": "Conference League: Round-up – Monaco und Freiburg souverän – Ajax büsst spät für frühe Rote",
-    "image": "https://www.srf.ch/static/cms/images//320ws/f64aec.webp"
   },
   {
     "title": "Fussball-Podcast Sykora Gisler – «Sie zählen jeden Pfostenschuss, kennen aber keinen Schmetterling»",
@@ -132,16 +124,20 @@
     "image": "https://www.srf.ch/static/cms/images//320ws/30dbbf.webp"
   },
   {
+    "title": "Croci-Torti als Antreiber – Wie der FC Lugano zum Abbild seines Trainers wurde",
+    "image": "https://www.srf.ch/static/cms/images//320ws/985d02.webp"
+  },
+  {
     "title": "Internationale Fussball-News – Probierz wird Lettlands Nationaltrainer",
     "image": "https://www.srf.ch/static/cms/images//320ws/af09c6.webp"
   },
   {
-    "title": "Internationale Fussball-News – Wegen Finanzverstössen: Marseille wird Punkt abgezogen",
-    "image": "https://www.srf.ch/static/cms/images//320ws/7cc681.webp"
+    "title": "Conference League: Round-up – Monaco und Freiburg souverän – Ajax büsst spät für frühe Rote",
+    "image": "https://www.srf.ch/static/cms/images//320ws/f64aec.webp"
   },
   {
-    "title": "Schweizer Fussball-News – YB leiht Rufener neu nach Vaduz aus – Cup-Viertelfinals angesetzt",
-    "image": "https://www.srf.ch/static/cms/images//320ws/033106.webp"
+    "title": "National League am Freitag – Bern zwingt auch ZSC in die Knie – Lugano schlägt Zug",
+    "image": "https://www.srf.ch/static/cms/images//320ws/c28e0dd.webp"
   },
   {
     "title": "1. Sieg der Klubgeschichte – Müller führt Hamilton zu historischem Erfolg",
@@ -162,10 +158,6 @@
   {
     "title": "National League am Mittwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
     "image": "https://www.srf.ch/static/cms/images//320ws/93df5a.webp"
-  },
-  {
-    "title": "Fan-Liebling, Familienbande – So haben die Tigers ihr Spengler-Cup-Kader verfeinert",
-    "image": "https://www.srf.ch/static/cms/images//320ws/dd0b70.webp"
   },
   {
     "title": "SRF überträgt live – Wawrinka-Abschied: Die finale Rückhand wird am Samstag gespielt",
